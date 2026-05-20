@@ -4,23 +4,29 @@
 Discord bot aesthetic untuk server, dibuat pakai **JavaScript** dan **discord.js**.
 
 ╭・୨୧﹒features﹒🌸
-│ 💬 Auto reply command
-│ 🎟️ ticket system
-│ 🎀 role button
-│ 🖼️ welcome image
-│ 🛒 Store / order menu
-╰・♡
 
+│ 💬 Auto reply command  
+│ 🎟️ ticket system  
+│ 🎀 role button  
+│ 🖼️ welcome image  
+│ 🛒 Store / order menu  
+  
+╰・♡ 
+ 
 ╭・୨୧﹒tech. 🛠️
-│ » Node.js
-│ » Discord.js
-│ » GitHub
-│ » .env
-╰・♡
+
+│ » Node.js  
+│ » Discord.js  
+│ » GitHub  
+│ » .env  
+  
+╰・♡  
 
 ╭・୨୧﹒how to run﹒🚀
-```bash
-npm install
-node index.js
-```
+  
+```bash  
+npm install  
+node index.js  
+```  
+  
 ╰・୨୧
