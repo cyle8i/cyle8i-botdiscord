@@ -5,11 +5,11 @@ Discord bot aesthetic untuk server, dibuat pakai **JavaScript** dan **discord.js
 
 ╭・୨୧﹒features﹒🌸
 
-│ 💬 Auto reply command  
+│ 💬 auto reply command  
 │ 🎟️ ticket system  
 │ 🎀 role button  
 │ 🖼️ welcome image  
-│ 🛒 Store / order menu  
+│ 🛒 store/order menu  
   
 ╰・♡ 
  
